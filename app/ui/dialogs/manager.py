@@ -31,8 +31,10 @@ class Dialogs:
         """Bring up a window as it was left, without on_open."""
         if self.current is not window:
             self.fade_out()
-            self.current = window
+            previous, self.current = self.current, window
             self.transition.enter()
+            if previous:
+                previous.on_close()
         self.set_typing(window.TYPING)
 
     def close(self):

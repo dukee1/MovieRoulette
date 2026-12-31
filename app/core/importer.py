@@ -61,7 +61,10 @@ def from_csv(text):
     if not lines:
         return []
     delimiter = max(",;\t", key=lines[0].count)
-    rows = list(csv.reader(io.StringIO(text), delimiter=delimiter))
+    try:
+        rows = list(csv.reader(io.StringIO(text), delimiter=delimiter))
+    except csv.Error as error:
+        raise ValueError(f"CSV: {error}") from error
     header = [cell.strip().lower() for cell in rows[0]]
     if any(key in header for key in TITLE_KEYS):
         records = (dict(zip(header, row)) for row in rows[1:])
