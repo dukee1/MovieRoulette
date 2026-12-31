@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+*.spec
+settings.json
+library.json
+watchlist*.csv
+watchlist*.json
+.env

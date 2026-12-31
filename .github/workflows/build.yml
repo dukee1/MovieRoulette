@@ -1,0 +1,29 @@
+name: Build Windows exe
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pyinstaller
+      - run: python -m unittest
+      - run: pyinstaller --noconfirm --onefile --noconsole --name MovieRoulette --add-data "locales;locales" --add-data "assets;assets" --hidden-import pygame._sdl2.video --icon assets/icons/app.ico main.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MovieRoulette
+          path: dist/MovieRoulette.exe
+      - if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/MovieRoulette.exe

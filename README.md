@@ -1,0 +1,75 @@
+# Movie Roulette
+
+A full-screen wheel that picks a movie from your watchlist.
+
+Almost every day my girlfriend and I debated which movie to watch, and eventually we got tired of
+spending 40 minutes picking one. We decided to choose at random from our watchlists, but I couldn't
+find a decent online wheel that could handle hundreds of titles. So I built my own.
+Hope this will help any of you solve a similar problem.
+
+![A picked movie with its card](docs/card.jpg)
+
+<details>
+<summary>Side menu</summary>
+
+![Side menu with history and removed movies](docs/menu.jpg)
+
+</details>
+
+<details>
+<summary>Add movies menu</summary>
+
+![Add movies menu](docs/add-movie.jpg)
+
+</details>
+
+## Features
+
+- Import CSV (including the Letterboxd export), JSON or TXT lists, or type them in
+- Poster, description, rating and trailer from TMDB (needs your own free API key)
+- My list with search, history, removed movies with restore, ticking sound and confetti
+- Built-in step-by-step guide for getting the TMDB key
+- 7 interface languages
+
+## Run from source
+
+```
+pip install -r requirements.txt
+python main.py
+```
+
+## Keys
+
+`Space` spins. `Esc` closes a window or menu, otherwise minimizes. Drag a list file into the window to import it.
+
+## Your data
+
+Lists, settings and the TMDB key are stored outside the project:
+`%APPDATA%\MovieRoulette` (Windows), `~/Library/Application Support/MovieRoulette` (macOS),
+`~/.config/movie-roulette` (Linux). The key is stored as plain text.
+
+## Project layout
+
+```
+main.py            entry point
+app/core           library, import, settings, translations
+app/services       TMDB and external links
+app/ui             main screen, wheel, card, menu and drawing
+app/ui/dialogs     windows, one file each
+assets             fonts, icons and the key guide screenshots
+locales            interface texts
+tests              unit tests
+```
+
+Want to fix something or add a language? See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Credits
+
+Created by [Ivan Yermak](https://github.com/dukee1).
+Inspired by [Yaryna Synelnykova](https://github.com/s-yaryna).
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
+Fonts: Montserrat, JetBrains Mono and Noto Sans Mono (SIL Open Font License, see `assets/fonts`).
+Icons are based on Lucide (ISC License, see `assets/icons`).
+The GitHub mark belongs to GitHub and is used only as a link to profiles.
+MIT license covers the code.
