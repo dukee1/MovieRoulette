@@ -19,7 +19,7 @@ def parse_year(value):
 
 
 def parse_lines(text):
-    """One movie per line, optional year in brackets: Beautiful Boy (2018)."""
+    """One movie per line"""
     movies = []
     for line in text.splitlines():
         line = line.strip()
