@@ -56,14 +56,61 @@ Lists, settings and the TMDB key are stored outside the project:
 ## Project layout
 
 ```
-main.py            entry point
-app/core           library, import, settings, translations
-app/services       TMDB and external links
-app/ui             main screen, wheel, card, menu and drawing
-app/ui/dialogs     windows, one file each
-assets             fonts, icons and the key guide screenshots
-locales            interface texts
-tests              unit tests
+MovieRoulette/
+├── app/
+│   ├── core/                  # Logic without the interface
+│   │   ├── i18n.py            # Translations, English when a text is missing
+│   │   ├── importer.py        # Reading lists from CSV, JSON and TXT
+│   │   ├── library.py         # Movies on the wheel, history and removed movies
+│   │   ├── settings.py        # Language, volume, confetti and the TMDB key
+│   │   └── storage.py         # Safe reading and writing of JSON
+│   ├── services/              # Outside services
+│   │   ├── links.py           # Links to Letterboxd, IMDb and YouTube
+│   │   └── tmdb.py            # Movie data from TMDB
+│   ├── ui/                    # Everything on the screen
+│   │   ├── dialogs/           # Windows on top of the wheel
+│   │   │   ├── add_movies.py  # Adding movies as a list or from a file
+│   │   │   ├── base.py        # Frame, title and close button of every window
+│   │   │   ├── confirm.py     # Question before something is erased
+│   │   │   ├── help.py        # Guide for getting the TMDB key
+│   │   │   ├── language.py    # List of languages
+│   │   │   ├── manager.py     # Opening and closing windows
+│   │   │   ├── my_list.py     # All movies, with search and removal
+│   │   │   └── settings.py    # Confetti and the TMDB key
+│   │   ├── application.py     # Main window, event loop and spinning
+│   │   ├── card.py            # Card of the picked movie
+│   │   ├── confetti.py        # Confetti from the bottom corners
+│   │   ├── draw.py            # Drawing of text, buttons, icons and boxes
+│   │   ├── key_notice.py      # Hint that the TMDB key is missing
+│   │   ├── menu.py            # Side menu
+│   │   ├── sound.py           # Ticks and the fanfare, generated in code
+│   │   ├── switch.py          # On/off switch
+│   │   ├── textbox.py         # Text field with selection and clipboard
+│   │   ├── theme.py           # Colors and fonts
+│   │   ├── transition.py      # Smooth appearance of windows
+│   │   ├── volume.py          # Speaker button and volume slider
+│   │   └── wheel.py           # The wheel itself
+│   └── paths.py               # Where the app files and user data live
+├── assets/
+│   ├── fonts/                 # Montserrat, JetBrains Mono and Noto Sans Mono
+│   ├── help/                  # Screenshots for the TMDB key guide
+│   └── icons/                 # App icon and interface icons
+├── docs/                      # Screenshots for this README
+├── locales/                   # Interface texts, one JSON file per language
+├── tests/
+│   ├── helpers.py             # Shared by the tests
+│   ├── test_importer.py       # Reading lists from files
+│   ├── test_library.py        # List, history and saving
+│   ├── test_services.py       # TMDB and links, without the network
+│   ├── test_settings.py       # Settings and translations
+│   └── test_ui.py             # Interface logic that needs no window
+├── .github/                   # Issue and pull request templates, tests and .exe build
+├── main.py                    # Entry point
+├── build.bat                  # Builds the Windows .exe
+├── requirements.txt           # Python libraries
+├── CONTRIBUTING.md            # How to change the code or add a language
+├── LICENSE                    # MIT license
+└── THIRD_PARTY_LICENSES.txt   # Licenses of the bundled libraries
 ```
 
 Want to fix something or add a language? See [CONTRIBUTING.md](CONTRIBUTING.md).
