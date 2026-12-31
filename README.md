@@ -33,7 +33,7 @@ Hope this will help any of you solve a similar problem.
 
 ## Download
 
-Get `MovieRoulette.exe` from the [latest release](https://github.com/dukee1/MovieRoulette).
+Get `MovieRoulette.exe` from the [latest release](https://github.com/dukee1/MovieRoulette/releases/latest).
 No installation is needed. Windows may warn about an unknown publisher: press **More info → Run anyway**.
 
 ## Run from source

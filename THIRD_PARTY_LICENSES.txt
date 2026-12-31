@@ -34,7 +34,7 @@ pygame-ce 2.5.9 (LGPL 2.1)
 Source code: https://github.com/pygame-community/pygame-ce/tree/2.5.9
 Used unmodified. The full source code of Movie Roulette and the build script are public, so the
 program can be rebuilt with a modified version of pygame-ce:
-https://github.com/dukee1/movie-roulette
+https://github.com/dukee1/MovieRoulette
 
 GNU LESSER GENERAL PUBLIC LICENSE
                        Version 2.1, February 1999
