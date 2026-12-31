@@ -31,6 +31,11 @@ Hope this will help any of you solve a similar problem.
 - Built-in step-by-step guide for getting the TMDB key
 - 7 interface languages
 
+## Download
+
+Get `MovieRoulette.exe` from the [latest release](https://github.com/dukee1/MovieRoulette).
+No installation is needed. Windows may warn about an unknown publisher: press **More info → Run anyway**.
+
 ## Run from source
 
 ```
@@ -73,3 +78,4 @@ Fonts: Montserrat, JetBrains Mono and Noto Sans Mono (SIL Open Font License, see
 Icons are based on Lucide (ISC License, see `assets/icons`).
 The GitHub mark belongs to GitHub and is used only as a link to profiles.
 MIT license covers the code.
+Licenses of the bundled libraries are in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
