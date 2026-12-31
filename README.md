@@ -68,6 +68,43 @@ tests              unit tests
 
 Want to fix something or add a language? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Roadmap
+
+Everything planned on the way to version 2.0. The order may change, and each update ships when it
+is ready. Ideas are welcome in [issues](https://github.com/dukee1/MovieRoulette/issues).
+
+### On the way to 2.0
+
+- [ ] Automatic updates
+- [ ] Ready-made lists from TMDB, not only your own
+- [ ] Confetti that matches the movie's genre, with popcorn and movie tickets when there is no TMDB key
+- [ ] A button to clear the whole list
+- [ ] Simpler minimize and close buttons
+- [ ] Light theme
+- [ ] More dark and light themes, chosen in Settings
+- [ ] Windowed mode, with Esc leaving full screen
+- [ ] Elimination mode
+- [ ] Builds for macOS and Linux
+
+### Help wanted
+
+- [ ] Kazakh texts checked by a native speaker
+- [ ] Tajik texts checked by a native speaker
+
+<details>
+<summary>Already done</summary>
+
+- [x] Import from CSV (including the Letterboxd export), JSON and TXT, or typing a list in
+- [x] Movie card with poster, description, rating and trailer from TMDB
+- [x] Links to Letterboxd and IMDb
+- [x] My list with search
+- [x] History and removed movies with restore
+- [x] Ticking sound with volume control, and confetti
+- [x] Step-by-step guide for getting the TMDB key
+- [x] 7 interface languages
+
+</details>
+
 ## Credits
 
 Created by [Ivan Yermak](https://github.com/dukee1).
