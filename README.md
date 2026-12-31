@@ -129,6 +129,7 @@ is ready. Ideas are welcome in [issues](https://github.com/dukee1/MovieRoulette/
 - [ ] Confetti that matches the movie's genre, with popcorn and movie tickets when there is no TMDB key
 - [ ] A button to clear the whole list
 - [ ] Simpler minimize and close buttons
+- [ ] Radio buttons for "Add to current list" and "Replace list" in the import window
 - [ ] Light theme
 - [ ] More dark and light themes, chosen in Settings
 - [ ] Windowed mode, with Esc leaving full screen
