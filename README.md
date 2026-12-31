@@ -123,6 +123,8 @@ is ready. Ideas are welcome in [issues](https://github.com/dukee1/MovieRoulette/
 ### On the way to 2.0
 
 - [ ] Automatic updates
+- [ ] Display 5 items in the "Removed" section
+- [ ] Enable dragging the scrollbar with the mouse
 - [ ] Ready-made lists from TMDB, not only your own
 - [ ] Confetti that matches the movie's genre, with popcorn and movie tickets when there is no TMDB key
 - [ ] A button to clear the whole list
